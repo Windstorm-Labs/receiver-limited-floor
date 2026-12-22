@@ -10,7 +10,7 @@
 
 ## Published Paper
 
-**[Windstorm-Institute/receiver-limited-floor](https://github.com/Windstorm-Institute/receiver-limited-floor)** — paper PDF, article HTML, Zenodo DOI
+**[Windstorm-Institute/receiver-limited-floor](https://github.com/Windstorm-Institute/receiver-limited-floor)** — paper PDF, Zenodo DOI
 
 **Website article:** [windstorminstitute.org/articles/receiver-limited-floor.html](https://windstorminstitute.org/articles/receiver-limited-floor.html)
 
@@ -19,9 +19,7 @@
 ```bash
 git clone https://github.com/Windstorm-Labs/receiver-limited-floor.git
 cd receiver-limited-floor
-# Install deps (no requirements.txt yet — see Windstorm-Labs/throughput-experiments/requirements.txt
-# for the closest-known dependency pin: torch, transformers, datasets, accelerate, bitsandbytes,
-# numpy, scipy, pandas, scikit-learn, tqdm, tokenizers).
+pip install -r requirements.txt
 
 # Canonical entry point: run_full_experiment.py
 #   - Subprocess isolation per model (CUDA recovery on crash)
