@@ -3,12 +3,11 @@
 # Run with: nohup bash run_full.sh &> results/full_experiment.log &
 #
 # Monitor with:
-#   tail -f ~/throughput_experiment/results/full_experiment.log
-#   cat ~/throughput_experiment/results/progress.json | python3 -m json.tool
+#   tail -f results/full_experiment.log
+#   cat results/progress.json | python3 -m json.tool
 
 set -euo pipefail
-cd ~/throughput_experiment
-source /home/hermes-oc1/.hermes/hermes-agent/venv/bin/activate
+cd "$(dirname "$0")"
 
 echo "============================================="
 echo "FULL-SCALE THROUGHPUT EXPERIMENT"

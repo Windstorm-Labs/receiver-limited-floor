@@ -19,7 +19,7 @@ os.environ["TOKENIZERS_PARALLELISM"] = "false"
 import numpy as np
 import torch
 
-BASE_DIR = os.path.expanduser("~/throughput_experiment")
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 RESULTS_DIR = os.path.join(BASE_DIR, "results")
 results_path = os.path.join(RESULTS_DIR, "bpb_results.csv")
 

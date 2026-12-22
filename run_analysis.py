@@ -16,7 +16,7 @@ import ruptures
 import plotly.graph_objects as go
 import statsmodels.api as sm
 
-BASE_DIR = os.path.expanduser("~/throughput_experiment")
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 RESULTS_DIR = os.path.join(BASE_DIR, "results")
 CHARTS_DIR = os.path.join(BASE_DIR, "charts")
 

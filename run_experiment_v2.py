@@ -24,7 +24,7 @@ import numpy as np
 import torch
 
 # Directories
-BASE_DIR = os.path.expanduser("~/throughput_experiment")
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 DATA_DIR = os.path.join(BASE_DIR, "data")
 RESULTS_DIR = os.path.join(BASE_DIR, "results")
 CHARTS_DIR = os.path.join(BASE_DIR, "charts")

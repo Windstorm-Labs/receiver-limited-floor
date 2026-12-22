@@ -12,7 +12,7 @@ import sys
 import numpy as np
 from datetime import datetime
 
-BASE_DIR = os.path.expanduser("~/throughput_experiment")
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 RESULTS_DIR = os.path.join(BASE_DIR, "results")
 CHARTS_DIR = os.path.join(BASE_DIR, "charts_full")
 BPB_PATH = os.path.join(RESULTS_DIR, "full_bpb_results.csv")

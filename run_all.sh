@@ -2,7 +2,7 @@
 # Run each model in its own process to avoid memory accumulation.
 # Checks CSV for already-completed models and skips them.
 
-cd ~/throughput_experiment
+cd "$(dirname "$0")"
 RESULTS="results/bpb_results.csv"
 
 eval_model() {

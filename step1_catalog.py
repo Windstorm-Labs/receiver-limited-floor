@@ -74,7 +74,7 @@ CANDIDATE_MODELS = [
     ("allenai/OLMo-1B-hf", "LLM", "1B", "OLMo 1B"),
 ]
 
-RESULTS_DIR = os.path.expanduser("~/throughput_experiment/results")
+RESULTS_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "results")
 os.makedirs(RESULTS_DIR, exist_ok=True)
 
 catalog = []

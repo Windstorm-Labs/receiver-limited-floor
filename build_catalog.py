@@ -13,7 +13,7 @@ import time
 import requests
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
-BASE_DIR = os.path.expanduser("~/throughput_experiment")
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 RESULTS_DIR = os.path.join(BASE_DIR, "results")
 ROSTER_PATH = "/srv/repos/windy-pro/THE_CLINIC/MASTER_ROSTER.json"
 CATALOG_PATH = os.path.join(RESULTS_DIR, "full_catalog.csv")

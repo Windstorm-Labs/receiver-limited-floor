@@ -12,7 +12,7 @@ import subprocess
 import sys
 import time
 
-BASE_DIR = os.path.expanduser("~/throughput_experiment")
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 RESULTS_DIR = os.path.join(BASE_DIR, "results")
 CORPUS_PATH = os.path.join(BASE_DIR, "data/reference_corpus.txt")
 results_path = os.path.join(RESULTS_DIR, "bpb_results.csv")

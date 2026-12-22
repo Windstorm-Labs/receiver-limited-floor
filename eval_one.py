@@ -16,7 +16,7 @@ from transformers import (
     AutoTokenizer, AutoModelForCausalLM, AutoModelForSeq2SeqLM, AutoModelForMaskedLM
 )
 
-BASE_DIR = os.path.expanduser("~/throughput_experiment")
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 results_path = os.path.join(BASE_DIR, "results/bpb_results.csv")
 
 model_id = sys.argv[1]

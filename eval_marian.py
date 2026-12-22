@@ -119,7 +119,7 @@ def main():
 
     repo_id = sys.argv[1]
     vocab_size = int(sys.argv[2])
-    corpus_path = os.path.expanduser("~/throughput_experiment/data/reference_corpus.txt")
+    corpus_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "reference_corpus.txt")
 
     if not os.path.exists(corpus_path):
         print(json.dumps({"status": "error", "error_msg": f"Corpus not found: {corpus_path}"}))

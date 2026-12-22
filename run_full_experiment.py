@@ -23,7 +23,7 @@ import sys
 import time
 from datetime import datetime, timedelta
 
-BASE_DIR = os.path.expanduser("~/throughput_experiment")
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 RESULTS_DIR = os.path.join(BASE_DIR, "results")
 CATALOG_PATH = os.path.join(RESULTS_DIR, "full_catalog.csv")
 BPB_RESULTS_PATH = os.path.join(RESULTS_DIR, "full_bpb_results.csv")
