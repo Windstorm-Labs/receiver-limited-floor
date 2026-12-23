@@ -89,7 +89,10 @@ print(f"  ρ = {rho:.4f}, p = {sp_pval:.6f}")
 print("\n--- C. PLATEAU / CHANGEPOINT DETECTION ---")
 v_plateau = "N/A"
 try:
-    df_sorted = df_ok.sort_values("log2_vocab").reset_index(drop=True)
+    # 25 of the 43 models share a vocabulary size with another model. A stable sort keeps
+    # file order within ties, so the result repeats; other tie orders move the changepoint
+    # (32,000 to 50,265 over 100 random orders), so treat it as a rough estimate.
+    df_sorted = df_ok.sort_values("log2_vocab", kind="stable").reset_index(drop=True)
     signal = df_sorted["BPB"].values
     
     if len(signal) >= 5:
