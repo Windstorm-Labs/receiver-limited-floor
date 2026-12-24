@@ -491,7 +491,7 @@ else:
 print("\n--- B. PLATEAU DETECTION ---")
 v_plateau = "N/A"
 try:
-    df_sorted = df_ok.sort_values("log2_vocab").reset_index(drop=True)
+    df_sorted = df_ok.sort_values("log2_vocab", kind="stable").reset_index(drop=True)
     signal = df_sorted["BPB"].values
     
     if len(signal) >= 5:
